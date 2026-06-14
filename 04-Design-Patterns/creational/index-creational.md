@@ -1,0 +1,142 @@
+# Index — criacional
+
+Use this index to quickly access the files and subfolders of this folder.
+
+## Subfolders
+
+- [[index-abstract-factory|Abstract Factory]]
+- [[index-builder|Builder]]
+- [[index-factory-method|Factory Method]]
+- [[index-prototype|Prototype]]
+- [[index-singleton|Singleton]]
+
+## REFERENCES
+
+- https://www.java2s.com/
+- https://github.com/KAYOKG/BibliotecaDev/blob/main/LivrosDev/Coaching%20Agile%20Teams%20-%20A%20Companion%20for%20ScrumMasters%2C%20Agile%20Coaches%2C%20and%20Project%20Managers%20in%20Transition%20-%20Autor%20(Adkins%20Lyssa).pdf
+- https://codeforces.com/problemset/problem/2220/B
+- https://dev.to/rodrig_mars/escreva-seu-proprio-menu-atm-em-4054
+- https://github.com/camilatigre/listamaravilhosaopensource
+- https://github.com/codecrafters-io/build-your-own-x
+- https://github.com/codecrafters-io/build-your-own-x?tab=readme-ov-file#build-your-own-neural-network
+- https://data.stackexchange.com/stackoverflow/query/53058/top-users-by-country#resultSets
+- https://github.com/hexagonal-sun/moss
+- https://github.com/KAYOKG/BibliotecaDev/tree/main
+- https://github.com/seawish/books/blob/master/books/c%2B%2B%20tutorial.pdf
+- https://codesandbox.io/templates/javascript
+- https://github.com/marianabsctba
+- https://github.com/marianabsctba/cybersecurity_roadmap
+- https://tech.onebitcode.com/
+- https://www.devmedia.com.br/
+- Icode This - https://icodethis.com/
+- fullstack open - https://fullstackopen.com/
+- https://github.com/donnemartin/system-design-primer
+- https://github.com/qazbnm456/awesome-web-security
+- https://github.com/marianabsctba/cybersecurity_roadmap/tree/main
+- https://www.tabnews.com.br/andersonlimadev/tendencias-tecnologicas-para-2026-o-que-vai-transformar-empresas-desenvolvedores-e-a-vida-cotidiana
+- https://data.stackexchange.com/
+- https://github.com/alexandresanlim/Badges4-README.md-Profile
+- https://www.toptal.com/developers/gitignore
+- https://github.com/octocat
+- https://github.com/github
+- https://github.com/KAYOKG/BibliotecaDev
+- https://github.com/Asabeneh/30-Days-Of-Python
+- https://github.com/search?q=beginner&type=repositories
+- https://medium.com/@steveandc/33-fundamentals-every-javascript-developer-should-know-13dd720a90d1
+- https://stackedit.io/
+- https://github.com/Difnandes/
+- https://github.com/tiagoboeing/33-js-concepts
+- https://github.com/Sevistuo/https-github.com-danistefanovic-build-your-own-x
+- https://github.com/yurimutti/recursos-frontend?tab=readme-ov-file#cores
+- https://github.com/EbookFoundation/free-programming-books
+- https://github.com/tiagoboeing/33-js-concepts#1-pilha-de-chamadas
+- https://github.com/lydiahallie/javascript-questions?utm_source=chatgpt.com
+- https://github.com/Chalarangelo/30-seconds-of-code?utm_source=chatgpt.com
+- Sistemas Embarcados: https://insper-embarcados.github.io/
+- https://survey.stackoverflow.co/
+- https://python-guide-pt-br.readthedocs.io/pt-br/latest/writing/structure.html
+- https://www.reddit.com/r/robloxgamedev/comments/1mwa8us/i_want_to_learn_to_make_roblox_games_what_roadmap/
+- BrawlDevRBLX https://www.youtube.com/@BrawlDevRBLX
+- MonzterDEV• https://www.youtube.com/@MonzterDEV
+- [Editor de código online](https://stackblitz.com/)
+- [Stackoverflow em PT](https://pt.stackoverflow.com/)
+- [Código fonte](https://www.codigofonte.net/scripts/javascript)
+- [Freecode org](https://www.freecodecamp.org/)
+- [Leetcode](https://leetcode.com/)
+- [Codewars](https://www.codewars.com/kata/52fba66badcd10859f00097e)
+- [Comunidade de Programação GUJ](https://www.guj.com.br/)
+- [Código úteis em Java Script](https://terminalroot.com.br/2016/12/alguns-codigos-simples-de-javascript-2.html)
+- [Python](https://pypi.org/)
+- [Análise SEO](https://pagespeed.web.dev/)
+- [Lighthouse](https://developer.chrome.com/docs/lighthouse/overview/#:~:text=Lighthouse%20is%20an%20open-source%2C%20automated%20tool%20for%20improving,performance%2C%20accessibility%2C%20progressive%20web%20apps%2C%20SEO%20and%20more.)
+- [Codepen](https://codepen.io/)
+- [Material CSS](https://tableless.github.io/iniciantes/manual/css/background.html)
+- [React](https://react.dev/)
+- [Gerador de gradiente](https://www.learnui.design/tools/gradient-generator.html)
+- [IBM Orientação a Objetos](https://dcm.ffclrp.usp.br/~evandro/ibm1030/intro_java/java_basics.html#:~:text=Compilada%20ou%20interpretada&text=Com%20Java%20acontecem%20as%20duas,e%20executa%20o%20Java%20bytecode.)
+- [Svelte](https://svelte.dev/)
+- [CodeAcademy](https://www.codecademy.com/)
+- [Fórum Brasileiro Sobre Java Script](https://www.guj.com.br)
+- [Criando HTML online](https://designerz.vercel.app/?fbclid=IwAR3m3drpRIBqjBFomO9GJ41mke9QYKu-fPVYZOFCWPsDYhUge4WWSSA5BRc )
+- [Gerador de gradiente](https://www.learnui.design/)
+- [Alexa](https://developer.amazon.com/alexa)
+- ⦁	http://localhost:63903/_multibytecodec.html Página local (não acessível externamente)
+- ⦁	https://ant.design/components/layout
+- https://babeljs.io/repl#?browsers=defaults%2C%20not%20ie%2011%2C%20not%20ie_mob%2011&build=&builtIns=false&corejs=3.21&spec=true&loose=false&code_lz=MYewdgzgLgBGIFsCmMC8MDkAJJYBOAlgI4CuSGA3AFBA&debug=false&forceAllTransforms=false&modules=false&shippedProposals=false&circleciRepo=&evaluate=false&fileSize=false&timeTravel=false&sourceType=module&lineWrap=true&presets=env%2Creact%2Cstage-2&prettier=false&targets=Electron-1.8%252CNode-10.13&version=7.24.7&externalPlugins=&assumptions=%7B%7D
+- https://bb.cruzeirodosulvirtual.com.br/ultra/courses/_1002046_1/outline/lti/launchFrame?toolHref=https:~2F~2Fbb.cruzeirodosulvirtual.com.br~2Fwebapps~2Fblackboard~2Fexecute~2Fblti~2FlaunchLink%3Fcourse_id%3D_1002046_1%26content_id%3D_17154525_1%26from_ultra%3Dtrue
+- https://blog.betrybe.com/javascript/projetos-em-javascript/#2
+- https://blog.betrybe.com/python/if-else/#4
+- https://cloud.ibm.com/login?state=https%3A%2F%2Fdataplatform.cloud.ibm.com%2Fregistration%2Fsteptwo%2F%3Fcontext%3Dwx%26apps%3Ddata_science_experience%2Cwatson_machine_learning%2Ccos%2Caiopenscale%26new_user%3Dtrue%26uucid%3D0b526de8c1c419db%26utm_content%3DWXAWW%26content_campaign_code%3DWXAWW&defaultId=henriquepacheco132@gmail.com&firstLogin=true
+- https://codepen.io/seyedi/pen/zYoeLEv
+- https://codesandbox.io/s/wispy-cache-qf5lwp
+- https://cursos.dankicode.com/campus/curso-cplus-completo
+- https://dashboard.commentbox.io/projects/5739931792048128-proj
+- https://designer.microsoft.com/
+- https://dev.to/
+- https://developers.google.com/identity/protocols/oauth2/javascript-implicit-flow?hl=pt-br#authorization-errors-origin-mismatch
+- https://developers.google.com/profile/u/112770905993409440660?hl=pt-br&utm_source=developer.android.com
+- https://dicasdeprogramacao.com.br/estrutura-de-selecao-multipla-escolha-caso/
+- https://diegoeis.github.io/code-guide/#html-attribute-order
+- https://docs.oracle.com/javase/tutorial/java/concepts/
+- https://earth.google.com/web/@-22.04821624,-48.43184433,-943.90558689a,7394569.05306816d,35y,0h,0t,0r/data=OgMKATA
+- https://flutter.dev/
+- https://freenet.org/dev/apps/
+- https://github.com/KAYOKG/BibliotecaDev/tree/main/LivrosDev
+- https://github.com/brunocampos01/banco-de-dados/tree/master/modelagem
+- https://invideo.io/ai/?adset_name=Invideo_AI&keyword=invideo%2Fai&network=o&device=c&matchtype=e&placement=o&campaign_id=686913176&adset_id=1323814379614058&ad_id=&msclkid=57a6972ff6cd14a6c4fbf14080a134a1&utm_source=bing&utm_medium=cpc&utm_campaign=Global_Search_Brand_Exact_EN&utm_term=invideo%2Fai&utm_content=Invideo%20AI
+- https://leetcode.com/explore/interview/card/leetcodes-interview-crash-course-data-structures-and-algorithms/
+- https://media.pearsoncmg.com/ph/esm/deitel/Android_HTP1e/codeExamples.html
+- https://michalsnik.github.io/aos/
+- https://miro.com/app/board/uXjVP6FoTok=/?utm_source=youtube&utm_medium=video&utm_campaign=attekitadev
+- https://outlook.office.com/mail/inbox/id/AAQkADlkNjQ5MzY5LWViMTMtNDMzYS04NjY2LWNkMzdiNmRiN2VkYwAQAN7UyN7CpWNGspvU9Kc5IAc%3D
+- https://preview.devin.ai/
+- https://preview.devin.ai/?playbook=playbook-ea9f2bcdffcf4e378306345b520c03e0
+- https://pythonacademy.com.br/blog/operadores-aritmeticos-e-logicos-em-python
+- https://pythoniluminado.netlify.app/funcoes
+- https://react-bootstrap.github.io/docs/getting-started/introduction
+- https://refactoring.guru/pt-br/design-patterns/prototype
+- https://sebrae.com.br/sites/PortalSebrae/cursosonline/nota-fiscal-eletronica,bc90b8a6a28bb610VgnVCM1000004c00210aRCRD
+- https://snack.expo.dev/?platform=android
+- https://stackblitz.com/edit/nativescript-battery-example?file=app%2Fmain-view-model.ts
+- https://stackblitz.com/edit/vitejs-vite-auaqo4?file=counter.js&terminal=dev
+- https://stackblitz.com/edit/vitejs-vite-auaqo4?file=index.html&terminal=dev
+- https://stackoverflow.com/search?q=API+RestFul
+- https://svelte.dev/docs/kit/images
+- https://web.facebook.com/marketplace/item/1166769307772919/?ref=search&referral_code=null&referral_story_type=post&tracking=browse_serp%3A6dececcb-8082-4efb-b9e1-863bdea8c58b
+- https://www.canva.com/design/DAGj9SmuTrY/gWJO-K3oSxlZbkFux2MaPw/edit
+- https://www.codecademy.com/profiles/henriquepacheco
+- https://www.codeminer42.com/?locale=pt-BR
+- https://www.codewars.com/join
+- https://www.codewars.com/kata/568ff914fc7a40a18500005c
+- https://www.deviantart.com/illustrum/art/Galadriel-463213465
+- https://www.devmedia.com.br/orientacao-a-objetos-simples-assim/3254
+- https://www.facebook.com/marketplace/item/1203481237970290?ref=search&referral_code=null&referral_story_type=post&tracking=browse_serp%3A0115d1ac-7849-4e50-a440-37a7954fc4fb
+- https://www.facebook.com/marketplace/item/1880609339400694?ref=search&referral_code=null&referral_story_type=post&tracking=browse_serp%3A0115d1ac-7849-4e50-a440-37a7954fc4fb
+- https://www.facebook.com/reel/7794304340627948
+- https://www.meta.ai/prompt/062a9604-f776-4953-a354-8c2b0b3dba95
+- https://www.onebitcode.com/javascript?utm_campaign=OBC-C+|+E0-UNC+|+CAR+|+SCH+|+T1S-BRD+|+CPA+|+BR+|+2022-11-10+|+FULL+STACK+|+Branding&utm_content=onebitcode&utm_term=00+|+SCH+|+Keywords+|++Branding&&utm_medium=paid-traffic&utm_source=g&ltk_gcm=20978031545&ltk_gag=161130217591&ltk_gac=689155321426&ltk_gne=g&gad_source=1&gclid=EAIaIQobChMIwaTJuPXRhQMVATjUAR1e-Q2MEAAYASAAEgIeFPD_BwE#investimento
+- https://www.qconcursos.com/questoes-de-concursos/disciplinas/tecnologia-da-informacao-programacao/javascript/questoes?from_omniauth=true&provider=google_one_tap
+- https://www.reddit.com/r/brdev/comments/117twcj/quanto_tempo_voc%C3%AAs_levaram_pra_conseguir_uma_vaga/?rdt=35271
+- ⦁	OAuth 2.0 para aplicativos da Web – Google https://developers.google.com/identity/protocols/oauth2/javascript-implicit-flow?hl=pt-br (developers.google.com in Bing)
+- ⦁	10 projetos em Javascript – Trybe https://blog.betrybe.com/javascript/projetos-em-javascript (blog.betrybe.com in Bing)
+- ⦁	Formação Full Stack JavaScript – OneBitCode https://www.bing.com/search?q="https%3A%2F%2Fwww.onebitcode.com%2Fjavascript%257C%2BE0-UNC%2B%257C%2BCAR%2B%257C%2BSCH%2B%257C%2BT1S-BRD%2B%257C%2BCPA%2B%257C%2BBR%2B%257C%2B2022-11-10%2B%257C%2BFULL%2BSTACK%2B%257C%2BBranding%26utm_content%3Donebitcode%26utm_term%3D00%2B%257C%2BSCH%2B%257C%2BKeywords%2B%257C%2B%2BBranding%26%26utm_medium%3Dpaid-traffic%26utm_source%3Dg%26ltk_gcm%3D20978031545%26ltk_gag%3D161130217591%26ltk_gac%3D689155321426%26ltk_gne%3Dg%26gad_source%3D1%26gclid%3DEAIaIQobChMIwaTJuPXRhQMVATjUAR1e-Q2MEAAYASAAEgIeFPD_BwE%23investimento (bing.com in Bing)

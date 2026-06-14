@@ -1,0 +1,292 @@
+# Index — 08-SOLID-Principles
+
+Use this index to quickly access the files and subfolders of this folder.
+
+## Subfolders
+
+- [[index-lsp-liskov-substitution-principle|LSP--Liskov Substituition Principle]]
+- [[index-ocp-open-closed-principle|OCP Open-Closed Principle]]
+- [[index-single-responsibility-principle|Single Responsibilit Principle]]
+
+## REFERENCES
+
+- https://www.java2s.com/
+- https://github.com/KAYOKG/BibliotecaDev/blob/main/LivrosDev/Coaching%20Agile%20Teams%20-%20A%20Companion%20for%20ScrumMasters%2C%20Agile%20Coaches%2C%20and%20Project%20Managers%20in%20Transition%20-%20Autor%20(Adkins%20Lyssa).pdf
+- https://codeforces.com/problemset/problem/2220/B
+- https://dev.to/rodrig_mars/escreva-seu-proprio-menu-atm-em-4054
+- Index of /books http://ntxc7ezh3xurkpzqjhct7fcwolpbycpqijxqid26exfxozwq6wmp6lyd.onion/books/
+- Main Page/ - The Hidden Wiki http://zqktlwiuavvvqqt4ybvgvi7tyo4hjl5xgfuvpdf6otjiycgwqbym2qad.onion/wiki/index.php/Main_Page/
+- Ciências Ocultas \| WeirdLog https://weirdlog.gt.tc/index.php/category/ciencias-ocultas/
+- The Anarchist Library http://libraryqxxiqakubqv3dc2bend2koqsndbwox2johfywcatxie26bsad.onion/special/index
+- https://github.com/camilatigre/listamaravilhosaopensource
+- https://github.com/codecrafters-io/build-your-own-x
+- https://github.com/codecrafters-io/build-your-own-x?tab=readme-ov-file#build-your-own-neural-network
+- https://thepiratebay.org/search.php?q=user:NoctDeath
+- https://data.stackexchange.com/stackoverflow/query/53058/top-users-by-country#resultSets
+- https://github.com/hexagonal-sun/moss
+- https://github.com/KAYOKG/BibliotecaDev/tree/main
+- https://github.com/seawish/books/blob/master/books/c%2B%2B%20tutorial.pdf
+- https://www.diegomacedo.com.br/introducao-ao-wireshark-deteccao-e-captura-de-trafego-em-redes/
+- https://codesandbox.io/templates/javascript
+- https://github.com/marianabsctba
+- https://github.com/marianabsctba/cybersecurity_roadmap
+- https://appideagenerator.com/
+- https://tech.onebitcode.com/
+- https://www.udemy.com/
+- https://www.devmedia.com.br/
+- Icode This - https://icodethis.com/
+- fullstack open - https://fullstackopen.com/
+- https://www.instagram.com/p/DQWZK3VkUKe/?img_index=3
+- https://github.com/donnemartin/system-design-primer
+- https://github.com/qazbnm456/awesome-web-security
+- https://www.instagram.com/p/DPwBTeHjTQ2/?img_index=7
+- trocar de IP - https://www.instagram.com/p/DMQr9kbu7-m/
+- Documentação de várias tecnologias - https://quickref.me/
+- Quebrando senha de um arquivo zip - https://www.instagram.com/p/DJfFjNpuvwW/
+- https://drive.google.com/drive/folders/1ege4w3KUEFjwNXHKPfZIgwLi9eBJex-A
+- https://drive.google.com/drive/folders/1eZ7Xet3lHWvq782QeTH4fk0UMJy8KtDM
+- https://console.cloud.google.com/vertex-ai/studio/multimodal?model=gemini-3-flash-preview&invt=AcGVFw&project=august-enigma-467219-g4
+- https://github.com/marianabsctba/cybersecurity_roadmap/tree/main
+- https://www.tabnews.com.br/andersonlimadev/tendencias-tecnologicas-para-2026-o-que-vai-transformar-empresas-desenvolvedores-e-a-vida-cotidiana
+- https://console.cloud.google.com/vertex-ai/publishers/google/model-garden/gemini-3-flash-preview?pli=1
+- https://data.stackexchange.com/
+- https://github.com/alexandresanlim/Badges4-README.md-Profile
+- https://www.toptal.com/developers/gitignore
+- https://github.com/octocat
+- https://github.com/github
+- https://www.svgrepo.com/vectors/delta/monocolor/
+- https://github.com/KAYOKG/BibliotecaDev
+- https://github.com/Asabeneh/30-Days-Of-Python
+- https://github.com/search?q=beginner&type=repositories
+- https://medium.com/@steveandc/33-fundamentals-every-javascript-developer-should-know-13dd720a90d1
+- https://stackedit.io/
+- https://github.com/Difnandes/
+- https://github.com/tiagoboeing/33-js-concepts
+- https://github.com/Sevistuo/https-github.com-danistefanovic-build-your-own-x
+- https://github.com/yurimutti/recursos-frontend?tab=readme-ov-file#cores
+- https://github.com/EbookFoundation/free-programming-books
+- https://github.com/tiagoboeing/33-js-concepts#1-pilha-de-chamadas
+- https://github.com/lydiahallie/javascript-questions?utm_source=chatgpt.com
+- https://github.com/Chalarangelo/30-seconds-of-code?utm_source=chatgpt.com
+- Sistemas Embarcados: https://insper-embarcados.github.io/
+- Processo de Resolução de Problemas em Computadores: https://roadmap.sh/ai/course/basic-troubleshooting-for-operating-systems
+- Coleção de APIs públicas: https://www.postman.com/explore
+- Coleção de APIs públicas e sobre APIs: https://blog.algomaster.io/p/whats-an-api
+- https://survey.stackoverflow.co/
+- Assistir TV https://pluto.tv/br/on-demand
+- https://mattdeitke.com/
+- https://lms.santanderopenacademy.com/courses/1447/pages/4-prompt-engineering-tecnicas-e-praticas-i?module_item_id=9432
+- https://udigrudroid.wordpress.com/2017/11/18/sites-vulneraveis-para-a-pratica-legal-de-invasao/
+- https://pt.quora.com/%C3%89-poss%C3%ADvel-reverter-o-hashed-de-uma-senha-com-bcrypt?topAns=1477743633716072
+- https://letsdefend.io/blog/how-to-detect-sql-injection
+- https://www.reddit.com/r/cybersecurity/comments/1kvs35o/how_to_detect_sql_injection/
+- https://python-guide-pt-br.readthedocs.io/pt-br/latest/writing/structure.html
+- https://lms.santanderopenacademy.com/ courses/1447/pages/4-prompt-engineering-tecnicas-e-praticas-i?module_item_id=9432
+- https://www.youtube.com/watch?v=hur9N6pHEbU&list=PLx4x_zx8csUjczg1qPHavU1vw1IkBcm40&index=4
+- http://www.linhadecodigo.com.br/artigo/346/serie-“iniciando-em-c”-variaveis.aspx
+- https://www.reddit.com/r/robloxgamedev/comments/1mwa8us/i_want_to_learn_to_make_roblox_games_what_roadmap/
+- BrawlDevRBLX https://www.youtube.com/@BrawlDevRBLX
+- MonzterDEV• https://www.youtube.com/@MonzterDEV
+- https://www.blender.org/thanks/
+- https://fund.blender.org/?utm_source=blender-4.5.2-installer-msi
+- https://wonderdynamics.com/#product
+- [Linhas de comandos Linux](https://docs.xubuntu.org/1810/user/pt_BR/command-line.html)
+- [Editor de código online](https://stackblitz.com/)
+- [Stackoverflow em PT](https://pt.stackoverflow.com/)
+- [Código fonte](https://www.codigofonte.net/scripts/javascript)
+- [Freecode org](https://www.freecodecamp.org/)
+- [Leetcode](https://leetcode.com/)
+- [Codewars](https://www.codewars.com/kata/52fba66badcd10859f00097e)
+- [Comunidade de Programação GUJ](https://www.guj.com.br/)
+- [Conceitos básicos de criptografia com Fábio Akita - parte 2](https://www.youtube.com/watch?v=HCHqtpipwu4)
+- [Utilizando o OllyDebuger](https://www.fergonez.net/rce/debugger)
+- [Sobre Criptografia](https://www.gta.ufrj.br/grad/10_1/aes/index_files/Page588.htm)
+- [Download código fontes](https://deitel.com/other-books/)
+- [Introdução ao C++](https://wiki.sj.ifsc.edu.br/index.php/Introdu%C3%A7%C3%A3o_C%2B%2B#Templates)
+- [Código úteis em Java Script](https://terminalroot.com.br/2016/12/alguns-codigos-simples-de-javascript-2.html)
+- [Uma Blockchain em 200 linhas](https://medium.com/@johnsonmauro/uma-blockchain-em-200-linhas-de-c%C3%B3digo-96823f72637a)
+- [Criação de mapas mentais](https://www.mindmeister.com/)
+- [Material de Universidade](https://dequeuniversity.com/)
+- [Registros de domínio](https://www.marcaria.com/ws/pt/registrar/dominios/registro-dominio-me?gclid=EAIaIQobChMI15rb6v2v9wIVbmxvBB0gwQ6AEAAYAiAAEgKauPD_BwE)
+- [Conteúdo de tecnologia](https://www.dropwizard.io/en/latest/manual/forms.html)
+- [Departamento de computação](http://www3.decom.ufop.br/decom/inicio/)
+- [Python](https://pypi.org/)
+- [Tudo sobre Redes e Protocolos](https://www.grc.com/default.htm)
+- [Tendência de novos sites](https://www.awwwards.com/websites/)
+- [Análise SEO](https://pagespeed.web.dev/)
+- [Lighthouse](https://developer.chrome.com/docs/lighthouse/overview/#:~:text=Lighthouse%20is%20an%20open-source%2C%20automated%20tool%20for%20improving,performance%2C%20accessibility%2C%20progressive%20web%20apps%2C%20SEO%20and%20more.)
+- [Construtor de site Bubble.io](https://bubble.io)
+- [Codepen](https://codepen.io/)
+- [Validador de páginas HTML](https://validator.w3.org/)
+- [Material CSS](https://tableless.github.io/iniciantes/manual/css/background.html)
+- [Material de HTML](https://www.rgagnon.com/howto.html )
+- [React](https://react.dev/)
+- [Responsividade - Vídeo YouTube](https://www.youtube.com/watch?v=H91DhKPjhPk)
+- [Gerador de gradiente](https://www.learnui.design/tools/gradient-generator.html)
+- [Desempenho de publicações](https://app.viralfindr.com/)
+- [Criação descrição de produtos](https://www.copy.ai/)
+- [IBM Orientação a Objetos](https://dcm.ffclrp.usp.br/~evandro/ibm1030/intro_java/java_basics.html#:~:text=Compilada%20ou%20interpretada&text=Com%20Java%20acontecem%20as%20duas,e%20executa%20o%20Java%20bytecode.)
+- [8 efeitos de transição em CSS3 – CSS3 Transitions (Wime)](https://wime.com.br/2015/08/21/8-efeitos-de-transicao-em-css3-css3-transitions/)
+- [Revistas de tecnologia antigas](https://archive.org/details/byte-magazine)
+- [Monitoramento e pesquisa de preços - Price2Spy](https://www.price2spy.com/)
+- [Mercado de PLRs](https://www.plrlab.com.br/)
+- [DeepMind](https://deepmind.google/)
+- [Claude (Anthropic)](https://www.anthropic.com/index/introducing-claude)
+- [DeepAI](https://deepai.org/)
+- [InVideo](https://invideo.io/)
+- [Artbreeder](https://artbreeder.com/)
+- [Resumidor de textos online (Anthiago)](https://anthiago.com/)
+- [Svelte](https://svelte.dev/)
+- [Solid.js](https://www.solidjs.com/)
+- [Node.js](https://nodejs.org/)
+- [CodeAcademy](https://www.codecademy.com/)
+- [Todos os protocolos de rede](https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.xhtml)
+- [Fórum Brasileiro Sobre Java Script](https://www.guj.com.br)
+- [FERRAMENTA PARA DESENVOLVIMENTO DE SITES](https://www.absci.com)
+- [Criando HTML online](https://designerz.vercel.app/?fbclid=IwAR3m3drpRIBqjBFomO9GJ41mke9QYKu-fPVYZOFCWPsDYhUge4WWSSA5BRc )
+- [Consulta de Marcas e Proprieade Intelectual](https://busca.inpi.gov.br/pePI/servlet/MarcasServletController)
+- [Projetos para o Guthub e Portfólio](https://www.youtube.com/watch?v=1MgDExP1nFY
+- [Biblioteca de Alexandria Digital](https://archive.org)
+- [Museu de Software Antigos](https://vetusware.com/
+- [Ideias de Projetos para Portfólio 2](https://www.youtube.com/watch?v=paVpmuUA4jQ
+- [Gerador de imagens com IA](https://www.fotor.com/)
+- [Banco de imagens](https://br.freepik.com/)
+- [Gerador de gradiente](https://www.learnui.design/)
+- [Gerador de fundo de tela](https://www.fffuel.co/dddepth/)
+- [Gerador de Gradientes](https://patternpad.com/)
+- [Ferramenta muito útil para tudo](https://online-video-cutter.com/pt/video-editor)
+- [Vídeo sobre enderaçamentos IPs](https://www.youtube.com/watch?v=G-m-iP1Ql6k)
+- [Estilizando caixa de busca em html e css](https://www.maujor.com/tutorial/estilizando-caixas-de-busca.php)
+- [Alexa](https://developer.amazon.com/alexa)
+- [AlphaFold](https://deepmind.com/blog/article/alphafold)
+- [DeepMind AlphaGo](https://deepmind.com/research/alphago)
+- [IA para geração de imagens, músicas, textos e até projetos comerciais](https://aitestkitchen.withgoogle.com/tools/image-fx)
+- [IA para desenhos](https://app.leonardo.ai/)
+- [IA para desenhos Nightcafe](https://creator.nightcafe.studio/)
+- [Artbreeder - Para fins criativos](https://artbreeder.com)
+- [Legendas: Descript](https://www.descript.com/)
+- [Criação de Apresentações(Power Pont): Tome app](https://www.tomeapp.com/)
+- [Organização e produtividade: Notion.ai](https://www.notion.ai/)
+- ⦁	http://localhost:63903/_multibytecodec.html Página local (não acessível externamente)
+- ⦁	http://odp.org/Computers/Software/Directories (odp.org in Bing) PPC Blog – Tutoriais e Estratégias de Google AdWords
+- ⦁	http://periodicos.ufc.br/eu/article/view/59450 (periodicos.ufc.br in Bing) MONSTROS S.A.: A Oportunidade Intraempreendedora em Tempos de Crise
+- ⦁	http://www.sis4.com/brModelo/download.html ⦁	(sis4.com in Bing)
+- ⦁	https://a3aengenharia.com.br/conteudo/artigos-tecnicos/transmissao-de-dados/#elementor-toc__heading-anchor-0 ⦁	(a3aengenharia.com.br in Bing)
+- ⦁	https://alt-638e5f8fa10ff.blackboard.com/.../forum-de-discussao/index.html ⦁	(alt-638e5f8fa10ff.blackboard.com in Bing)
+- ⦁	https://ant.design/components/layout
+- https://app.infura.io/dashboard/stats/ethereum/1h/43fe12f41c9140b5a0e79764c083de8f
+- https://app.infura.io/key/43fe12f41c9140b5a0e79764c083de8f/active-endpoints
+- https://app.qconcursos.com/simulados/tentativas/1241508/estatisticas?timestamp=1713842784264
+- https://app.rocketseat.com.br/classroom/primeiro-grupo-de-aulas-2
+- https://app.runwayml.com/video-tools/teams/henriquepacheco132/dashboard
+- https://aprendamais.mec.gov.br/course/index.php?categoryid=3
+- https://archive.org/details/1962-i-pianeti-contro-di-noi/1962%20i%20pianeti%20contro%20di%20noi%2002.jpg
+- https://archive.org/details/TheArrivalsRevised/TheArrivalsPt.01intro.avi
+- https://archive.org/details/gottlob-frege-begriffsschrift-english/page/10/mode/2up
+- https://archive.org/details/gottlob-frege-begriffsschrift-english/page/48/mode/2up
+- https://archive.org/details/lorfoftheringreturnofthekingfullcdrom
+- https://archive.org/details/microsoft-office-2010-standalone-collection
+- https://ava.cecyber.com/win-hardening-fitc/?fbclid=IwAR2ERw5dmzPbM1_32f1Kfw97tZ1c2FQGR-f0fIzwqw08f8hotXHjM7YJslQ
+- https://babeljs.io/repl#?browsers=defaults%2C%20not%20ie%2011%2C%20not%20ie_mob%2011&build=&builtIns=false&corejs=3.21&spec=true&loose=false&code_lz=MYewdgzgLgBGIFsCmMC8MDkAJJYBOAlgI4CuSGA3AFBA&debug=false&forceAllTransforms=false&modules=false&shippedProposals=false&circleciRepo=&evaluate=false&fileSize=false&timeTravel=false&sourceType=module&lineWrap=true&presets=env%2Creact%2Cstage-2&prettier=false&targets=Electron-1.8%252CNode-10.13&version=7.24.7&externalPlugins=&assumptions=%7B%7D
+- https://biblioteca-a.read.garden/
+- https://blockchaindemo.org/blockchain.html
+- https://blog.betrybe.com/javascript/projetos-em-javascript/#2
+- https://blog.betrybe.com/python/if-else/#4
+- https://braip.com/termos-de-compra/
+- https://bypass.hix.ai/undetectable-ai?msclkid=42633ea1b2991fc1fb5258cecd4b3b22&utm_source=bing&utm_medium=cpc&utm_campaign=Search%20%7C%20Bypass%20Function%7C%20GeneralL&utm_term=undetectable&utm_content=Undetectable%20%20Low
+- https://canaldemarketingdigital.com.br/conceitos-basicos/testes-ab/
+- https://chat.chatbotapp.ai/?model=gpt-3.5
+- https://claude.ai/chat/9a1da2f9-5c50-4849-bcff-b756417d62ea
+- https://cloud.ibm.com/login?state=https%3A%2F%2Fdataplatform.cloud.ibm.com%2Fregistration%2Fsteptwo%2F%3Fcontext%3Dwx%26apps%3Ddata_science_experience%2Cwatson_machine_learning%2Ccos%2Caiopenscale%26new_user%3Dtrue%26uucid%3D0b526de8c1c419db%26utm_content%3DWXAWW%26content_campaign_code%3DWXAWW&defaultId=henriquepacheco132@gmail.com&firstLogin=true
+- https://codepen.io/seyedi/pen/zYoeLEv
+- https://codesandbox.io/s/wispy-cache-qf5lwp
+- https://comunidade.orcafascio.com/
+- https://comunidade.orcafascio.com/member/ElrbIkwafb
+- https://cursos.dankicode.com/campus/curso-cplus-completo
+- https://deepmind.google/technologies/alphafold/
+- https://deno.com/
+- https://designer.microsoft.com/
+- https://dev.to/
+- https://developers.google.com/identity/protocols/oauth2/javascript-implicit-flow?hl=pt-br#authorization-errors-origin-mismatch
+- https://developers.google.com/profile/u/112770905993409440660?hl=pt-br&utm_source=developer.android.com
+- https://dicasdeprogramacao.com.br/estrutura-de-selecao-multipla-escolha-caso/
+- https://diegoeis.github.io/code-guide/#html-attribute-order
+- https://docs.oracle.com/javase/tutorial/java/concepts/
+- https://docs.snowflake.com/pt/user-guide-getting-started
+- https://federalassociados.com.br/billing
+- https://federalassociados.com.br/registroFinish/1087012
+- https://flutter.dev/
+- https://freenet.org/dev/apps/
+- https://github.com/KAYOKG/BibliotecaDev/tree/main/LivrosDev
+- https://github.com/brunocampos01/banco-de-dados/tree/master/modelagem
+- https://invideo.io/ai/?adset_name=Invideo_AI&keyword=invideo%2Fai&network=o&device=c&matchtype=e&placement=o&campaign_id=686913176&adset_id=1323814379614058&ad_id=&msclkid=57a6972ff6cd14a6c4fbf14080a134a1&utm_source=bing&utm_medium=cpc&utm_campaign=Global_Search_Brand_Exact_EN&utm_term=invideo%2Fai&utm_content=Invideo%20AI
+- https://learningnetwork.cisco.com/s/ccna-training-videos?utm_campaign=sem&utm_source=mediabuy&utm_medium=sem&gad_source=1&gad_campaignid=18382557355&gclid=Cj0KCQjw_dbABhC5ARIsAAh2Z-Sk1TtUmSZFiSQs98T7Y8Oat4xvB39riqLHrZzpMP5GlVoOowOpalQaAk_GEALw_wcB&gclsrc=aw.ds
+- https://learningnetwork.cisco.com/s/learning-plan-detail-standard?ltui__urlRecordId=a1c3i0000007q2fAAA&ltui__urlRedirect=learning-plan-detail-standard
+- https://leetcode.com/explore/interview/card/leetcodes-interview-crash-course-data-structures-and-algorithms/
+- https://lucid.app/documents#/home?folder_id=recent
+- https://lucid.app/lucidchart/31371ddf-988a-48c4-b95d-fdb409d1cdff/edit?page=0_0&invitationId=inv_612b3882-f5f4-48ba-b47e-baefee10dded#
+- https://media.pearsoncmg.com/ph/esm/deitel/Android_HTP1e/codeExamples.html
+- https://michalsnik.github.io/aos/
+- https://miro.com/app/board/uXjVP6FoTok=/?utm_source=youtube&utm_medium=video&utm_campaign=attekitadev
+- https://mycolor.space/gradient3?ori=to+left+top&hex=%230863DF&hex2=%23E600FF&hex3=%23090817&submit=submit
+- https://openai.com/index/dall-e-3/
+- https://perfil.vagas.solides.com.br/curriculo?aba=experiencias
+- https://pluto.tv/br/on-demand/series/61b8a8346011980013294566/season/1/episode/61b8a837601198001329459a
+- https://preview.devin.ai/
+- https://preview.devin.ai/?playbook=playbook-ea9f2bcdffcf4e378306345b520c03e0
+- https://pt.khanacademy.org/math/algebra/x2f8bb11595b61c86:functions/x2f8bb11595b61c86:evaluating-functions/v/what-is-a-function
+- https://pt.linkedin.com/pulse/sistemas-operacionais-para-hackers-e-pentesters-mendes-rodrigues
+- https://pt.wikisource.org/wiki/Contos_de_Andersen/Os_cisnes_selvagens
+- https://pythonacademy.com.br/blog/operadores-aritmeticos-e-logicos-em-python
+- https://pythoniluminado.netlify.app/funcoes
+- https://react-bootstrap.github.io/docs/getting-started/introduction
+- https://refactoring.guru/pt-br/design-patterns/prototype
+- https://sae.unb.br/cae/conteudo/unbfga/apc/new_estruturadecontrole.html
+- https://servicos.sinceti.net.br/index.php
+- https://snack.expo.dev/?platform=android
+- https://socialblade.com/
+- https://stackblitz.com/edit/nativescript-battery-example?file=app%2Fmain-view-model.ts
+- https://stackblitz.com/edit/vitejs-vite-auaqo4?file=counter.js&terminal=dev
+- https://stackblitz.com/edit/vitejs-vite-auaqo4?file=index.html&terminal=dev
+- https://stackoverflow.com/search?q=API+RestFul
+- https://sucuri.net/guides/owasp-top-10-security-vulnerabilities-2020/
+- https://svelte.dev/docs/kit/images
+- https://symfony.com/doc/6.3/index.html
+- https://trade.coinext.com.br/
+- https://try-check-tl.azurewebsites.net/gb/index2.html?utm_term=CHiI7Gh3GUyTa8XGgNqDyQ&utm_content=cpnnneqjvq3fllmtec2g&ts=1718582203
+- https://tudocortecostura.com.br/moldes-de-roupas-femininas-em-pdf-gratis/#1-bermuda-feminina-jeans-tamanhos-34-ao-38
+- https://web.facebook.com/1717525961/videos/882255376590819
+- https://web.facebook.com/ads/library/?active_status=all&ad_type=all&country=BR&media_type=all&q=Harmony%20Hair&search_type=keyword_unordered
+- https://web.facebook.com/marketplace/item/1166769307772919/?ref=search&referral_code=null&referral_story_type=post&tracking=browse_serp%3A6dececcb-8082-4efb-b9e1-863bdea8c58b
+- https://www.canva.com/design/DAGj9SmuTrY/gWJO-K3oSxlZbkFux2MaPw/edit
+- https://www.codecademy.com/profiles/henriquepacheco
+- https://www.codeminer42.com/?locale=pt-BR
+- https://www.codewars.com/join
+- https://www.codewars.com/kata/568ff914fc7a40a18500005c
+- https://www.coursera.org/degrees/landing/pathways?utm_source=marketing&utm_medium=alice&utm_campaign=degree_intent_survey
+- https://www.cursoemvideo.com/minha-conta/
+- https://www.deviantart.com/illustrum/art/Galadriel-463213465
+- https://www.devmedia.com.br/orientacao-a-objetos-simples-assim/3254
+- https://www.facebook.com/marketplace/item/1203481237970290?ref=search&referral_code=null&referral_story_type=post&tracking=browse_serp%3A0115d1ac-7849-4e50-a440-37a7954fc4fb
+- https://www.facebook.com/marketplace/item/1880609339400694?ref=search&referral_code=null&referral_story_type=post&tracking=browse_serp%3A0115d1ac-7849-4e50-a440-37a7954fc4fb
+- https://www.flexmonster.com/demos/js/loading-json-and-csv-file/
+- https://www.microserviceit.com.br/tecnologias-mais-atuais-para-armazenamento-de-dados/
+- https://www.novadax.com.br/product/orderbook?pair=BTC_BRL&tag=All
+- https://www.onebitcode.com/javascript?utm_campaign=OBC-C+|+E0-UNC+|+CAR+|+SCH+|+T1S-BRD+|+CPA+|+BR+|+2022-11-10+|+FULL+STACK+|+Branding&utm_content=onebitcode&utm_term=00+|+SCH+|+Keywords+|++Branding&&utm_medium=paid-traffic&utm_source=g&ltk_gcm=20978031545&ltk_gag=161130217591&ltk_gac=689155321426&ltk_gne=g&gad_source=1&gclid=EAIaIQobChMIwaTJuPXRhQMVATjUAR1e-Q2MEAAYASAAEgIeFPD_BwE#investimento
+- https://www.perplexity.ai/search/leia-este-site-https-idec-org-JqYsfMaYQwmCnGmiYQFfAg
+- https://www.qconcursos.com/questoes-de-concursos/disciplinas/tecnologia-da-informacao-programacao/javascript/questoes?from_omniauth=true&provider=google_one_tap
+- https://www.reddit.com/r/brdev/comments/117twcj/quanto_tempo_voc%C3%AAs_levaram_pra_conseguir_uma_vaga/?rdt=35271
+- https://www.udemy.com/courses/search/?src=ukw&q=c%2B%2B
+- https://www.youtube.com/watch?v=1OB75jEPjms&list=RDGMEMpBTPDS4vUcNkxDpMWGK7rw&index=4
+- ⦁	Instalando Kali Linux 2022 no Virtualbox – HackerSec Academy https://www.youtube.com/watch?v=3yzuMjNfw9A (youtube.com in Bing)
+- ⦁	Como integrar página de captura com o MailChimp – Pt 2/2 https://www.youtube.com/watch?v=D1RSG5RVFQs (youtube.com in Bing)
+- ⦁	Barrabás – Denian & Dianini (música) https://www.youtube.com/watch?v=da7F7v9i1Zg (youtube.com in Bing)
+- ⦁	(Título não disponível – vídeo removido ou indisponível) https://www.youtube.com/watch?v=q0q_JCNs-R4&list=RDq0q_JCNs-R4&start_radio=1
+- ⦁	Como Fazer Upload de Site HTML na Hostinger Brasil https://www.youtube.com/watch?v=qp1h7WCfD3I (youtube.com in Bing)
+- ⦁	(Vídeo não disponível) https://www.youtube.com/watch?v=v4CkkvTbGuM (youtube.com in Bing)
+- ⦁	Biblioteca-a https://biblioteca-a.read.garden (biblioteca-a.read.garden in Bing)
+- ⦁	OAuth 2.0 para aplicativos da Web – Google https://developers.google.com/identity/protocols/oauth2/javascript-implicit-flow?hl=pt-br (developers.google.com in Bing)
+- ⦁	10 projetos em Javascript – Trybe https://blog.betrybe.com/javascript/projetos-em-javascript (blog.betrybe.com in Bing)
+- ⦁	Alura – Cursos online de Tecnologia https://www.alura.com.br
+- ⦁	Novas perguntas de entrevista – Scott Hanselman http://www.hanselman.com/blog/new-interview-questions-for-senior-software-engineers (hanselman.com in Bing)
+- ⦁	Formação Full Stack JavaScript – OneBitCode https://www.bing.com/search?q="https%3A%2F%2Fwww.onebitcode.com%2Fjavascript%257C%2BE0-UNC%2B%257C%2BCAR%2B%257C%2BSCH%2B%257C%2BT1S-BRD%2B%257C%2BCPA%2B%257C%2BBR%2B%257C%2B2022-11-10%2B%257C%2BFULL%2BSTACK%2B%257C%2BBranding%26utm_content%3Donebitcode%26utm_term%3D00%2B%257C%2BSCH%2B%257C%2BKeywords%2B%257C%2B%2BBranding%26%26utm_medium%3Dpaid-traffic%26utm_source%3Dg%26ltk_gcm%3D20978031545%26ltk_gag%3D161130217591%26ltk_gac%3D689155321426%26ltk_gne%3Dg%26gad_source%3D1%26gclid%3DEAIaIQobChMIwaTJuPXRhQMVATjUAR1e-Q2MEAAYASAAEgIeFPD_BwE%23investimento (bing.com in Bing)
